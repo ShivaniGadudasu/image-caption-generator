@@ -1,0 +1,14 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Model and cache files
+*.bin
+*.pt
+*.safetensors
+.cache/
+huggingface/
+
+# Virtual environments
+venv/
+.env/
